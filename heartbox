@@ -1,7 +1,7 @@
 {
   "app": "heartbox",
   "version": 63,
-  "exportedAt": 1797591135952,
+  "exportedAt": 1797593052233,
   "modules": {
     "characters": [
       {
@@ -2437,7 +2437,7 @@
         "chatPageCss": "/* 玻璃雨雾 · Glass Mist\n   泡泡信号顶栏 / 底栏样式\n   只负责顶栏和底栏，不改气泡、背景、头像框。\n   用法：粘贴到聊天页 CSS，或作为 .css 导入。 */\n\n:root { --qq-input-expanded: 1; }\n\n/* ============================================================\n   iOS 玻璃胶囊顶栏 + 悬浮玻璃底栏\n   ============================================================ */\n.hb-chat-page .hb-chat-header {\n  position: absolute !important;\n  top: 0 !important;\n  left: 0 !important;\n  right: 0 !important;\n  min-height: calc(env(safe-area-inset-top, 0px) + 68px) !important;\n  background: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  pointer-events: none !important;\n  z-index: 30 !important;\n}\n.hb-chat-page .hb-chat-header-blur { display: none !important; }\n\n.hb-chat-page .hb-chat-header-content {\n  position: relative !important;\n  min-height: calc(env(safe-area-inset-top, 0px) + 68px) !important;\n  padding: 0 !important;\n  background: transparent !important;\n  border: none !important;\n  pointer-events: none !important;\n}\n\n/* 左侧玻璃返回胶囊 */\n.hb-chat-page .hb-chat-header-back {\n  position: absolute !important;\n  left: 10px !important;\n  top: calc(env(safe-area-inset-top, 0px) + 10px) !important;\n  width: auto !important;\n  min-width: 72px !important;\n  height: 36px !important;\n  padding: 0 8px 0 10px !important;\n  border-radius: 999px !important;\n  background: rgba(255,255,255,0.30) !important;\n  border: none !important;\n  box-shadow: 0 6px 18px rgba(0,0,0,0.08) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n  color: transparent !important;\n  display: inline-flex !important;\n  align-items: center !important;\n  justify-content: flex-start !important;\n  gap: 3px !important;\n  pointer-events: auto !important;\n  z-index: 35 !important;\n}\n.hb-chat-page .hb-chat-header-back svg { display: none !important; }\n.hb-chat-page .hb-chat-header-back::before {\n  content: \"\" !important;\n  width: 17px !important;\n  height: 17px !important;\n  background: url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c1c1e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><polyline points='15 18 9 12 15 6'/></svg>\") center / 17px 17px no-repeat !important;\n  flex-shrink: 0 !important;\n}\n.hb-chat-page .hb-chat-header-back::after {\n  content: \"999\" !important;\n  display: inline-flex !important;\n  align-items: center !important;\n  justify-content: center !important;\n  height: 20px !important;\n  padding: 0 7px !important;\n  border-radius: 999px !important;\n  background: #1c1c1e !important;\n  color: #fff !important;\n  font-size: 11px !important;\n  font-weight: 700 !important;\n  line-height: 1 !important;\n}\n\n/* 中间玻璃标题胶囊 */\n.hb-chat-page .hb-chat-header-profile {\n  position: absolute !important;\n  left: 50% !important;\n  right: auto !important;\n  top: calc(env(safe-area-inset-top, 0px) + 10px) !important;\n  transform: translateX(-50%) !important;\n  width: max-content !important;\n  max-width: 52vw !important;\n  height: 44px !important;\n  margin: 0 !important;\n  padding: 3px 16px !important;\n  border-radius: 999px !important;\n  background: rgba(255,255,255,0.30) !important;\n  border: none !important;\n  box-shadow: 0 6px 18px rgba(0,0,0,0.08) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n  display: flex !important;\n  flex-direction: column !important;\n  align-items: center !important;\n  justify-content: center !important;\n  pointer-events: auto !important;\n  z-index: 30 !important;\n}\n.hb-chat-page .hb-chat-header-avatars { display: none !important; }\n.hb-chat-page .hb-chat-header-title {\n  background: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  padding: 0 !important;\n  color: #111 !important;\n  font-size: 15px !important;\n  font-weight: 700 !important;\n  line-height: 1.2 !important;\n  max-width: 100% !important;\n  overflow: hidden !important;\n  white-space: nowrap !important;\n  text-overflow: ellipsis !important;\n}\n.hb-chat-page .hb-chat-header-title svg { display: none !important; }\n.hb-chat-page .hb-chat-header-name { color: #111 !important; }\n\n.hb-chat-page .hb-chat-header-profile::after {\n  content: none !important;\n  display: none !important;\n  font-size: 9.5px !important;\n  line-height: 1.15 !important;\n  color: #6e6e73 !important;\n  margin-top: 1px !important;\n  padding-left: 12px !important;\n  background: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='9'%3E%3Ccircle cx='4.5' cy='4.5' r='3.2' fill='%2334C759'/%3E%3C/svg%3E\") left center / 9px 9px no-repeat !important;\n}\n\n/* 右侧圆形玻璃按钮 */\n.hb-chat-page .hb-chat-header-call {\n  position: absolute !important;\n  right: 12px !important;\n  top: calc(env(safe-area-inset-top, 0px) + 12px) !important;\n  width: 38px !important;\n  height: 38px !important;\n  border-radius: 50% !important;\n  background: rgba(255,255,255,0.30) !important;\n  border: none !important;\n  box-shadow: 0 6px 18px rgba(0,0,0,0.08) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n  color: #1c1c1e !important;\n  display: flex !important;\n  align-items: center !important;\n  justify-content: center !important;\n  pointer-events: auto !important;\n  z-index: 35 !important;\n  overflow: visible !important;\n  padding: 0 !important;\n}\n.hb-chat-page .hb-chat-header-call svg { display: block !important; width: 18px !important; height: 18px !important; }\n.hb-chat-page .hb-chat-header-call::before { content: none !important; display: none !important; }\n\n/* 底部悬浮玻璃输入 + 功能栏 */\n.hb-chat-page .hb-chat-composer-dock {\n  bottom: calc(64px + env(safe-area-inset-bottom, 0px)) !important;\n  background: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  padding: 0 12px 2px !important;\n}\n.hb-chat-page .hb-chat-composer { background: transparent !important; border: none !important; padding: 0 !important; }\n.hb-chat-page .hb-floating-input { background: transparent !important; border: none !important; padding: 0 !important; }\n.hb-chat-page .hb-input-shell,\n.hb-chat-page .hb-input-shell[data-expanded=\"0\"],\n.hb-chat-page .hb-input-shell[data-expanded=\"1\"] {\n  display: grid !important;\n  grid-template-columns: minmax(0, 1fr) !important;\n  grid-template-rows: 44px !important;\n  width: 100% !important;\n  min-height: 44px !important;\n  max-height: 44px !important;\n  padding: 0 !important;\n  border: none !important;\n  background: transparent !important;\n  box-shadow: none !important;\n}\n.hb-chat-page .hb-input-editor {\n  width: 100% !important;\n  height: 44px !important;\n  min-height: 44px !important;\n  max-height: 44px !important;\n  padding: 10px 16px !important;\n  border: none !important;\n  border-radius: 999px !important;\n  background: rgba(255,255,255,0.30) !important;\n  box-shadow: 0 6px 18px rgba(0,0,0,0.08) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n}\n.hb-chat-page .hb-input-field,\n.hb-chat-page .hb-input-field-ghost { color: #1c1c1e !important; font-size: 16px !important; }\n.hb-chat-page .hb-input-send-wrap,\n.hb-chat-page .hb-input-send { display: none !important; }\n\n.hb-chat-page .hb-x-bottom-nav {\n  left: 10px !important;\n  right: 10px !important;\n  bottom: calc(8px + env(safe-area-inset-bottom, 0px)) !important;\n  width: auto !important;\n  height: 54px !important;\n  padding: 0 14px !important;\n  border-radius: 999px !important;\n  background: rgba(255,255,255,0.30) !important;\n  border: none !important;\n  box-shadow: 0 6px 18px rgba(0,0,0,0.08) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n}\n.hb-chat-page .hb-x-nav-item { width: 20% !important; height: 100% !important; color: #1c1c1e !important; }\n.hb-chat-page .hb-x-nav-item svg { display: block !important; width: 25px !important; height: 25px !important; stroke: #1c1c1e !important; }\n\n\n/* 无源码更新时直接输入 */\n.hb-chat-page .hb-input-placeholder { display: none !important; }\n.hb-chat-page .hb-input-field-ghost {\n  display: block !important;\n  visibility: visible !important;\n  opacity: 1 !important;\n  width: 100% !important;\n  min-height: 24px !important;\n  max-height: 24px !important;\n  color: #1c1c1e !important;\n  font-size: 16px !important;\n  line-height: 24px !important;\n  pointer-events: auto !important;\n  caret-color: #1d9bf0 !important;\n}\n\n\n/* ============================================================\n   最终：单胶囊输入框，左侧 +，右侧表情和语音\n   ============================================================ */\n.hb-chat-page .hb-x-bottom-nav { display: none !important; }\n\n.hb-chat-page .hb-chat-composer-dock {\n  bottom: calc(8px + env(safe-area-inset-bottom, 0px)) !important;\n  left: 0 !important;\n  right: 0 !important;\n  padding: 0 12px 4px !important;\n  background: transparent !important;\n  border: none !important;\n  box-shadow: none !important;\n  z-index: 80 !important;\n}\n.hb-chat-page .hb-chat-composer { background: transparent !important; border: none !important; padding: 0 !important; }\n.hb-chat-page .hb-floating-input { background: transparent !important; border: none !important; padding: 0 !important; }\n\n.hb-chat-page .hb-input-shell,\n.hb-chat-page .hb-input-shell[data-expanded=\"0\"],\n.hb-chat-page .hb-input-shell[data-expanded=\"1\"] {\n  display: grid !important;\n  grid-template-columns: 40px minmax(0, 1fr) 36px 36px !important;\n  grid-template-rows: 48px !important;\n  align-items: center !important;\n  column-gap: 2px !important;\n  width: 100% !important;\n  height: 48px !important;\n  min-height: 48px !important;\n  max-height: 48px !important;\n  padding: 4px 8px !important;\n  border: none !important;\n  border-radius: 999px !important;\n  background: rgba(255,255,255,0.32) !important;\n  box-shadow: 0 6px 18px rgba(0,0,0,0.08) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n  box-sizing: border-box !important;\n}\n\n.hb-chat-page .hb-input-avatar {\n  display: flex !important;\n  grid-column: 1 !important;\n  grid-row: 1 !important;\n  align-items: center !important;\n  justify-content: center !important;\n  width: 38px !important;\n  height: 38px !important;\n  min-width: 38px !important;\n  margin: 0 !important;\n  border-radius: 50% !important;\n  background: rgba(255,255,255,0.72) !important;\n  overflow: hidden !important;\n  position: relative !important;\n}\n.hb-chat-page .hb-input-avatar > * { display: none !important; }\n.hb-chat-page .hb-input-avatar::before {\n  content: \"+\" !important;\n  color: #1c1c1e !important;\n  font-size: 28px !important;\n  font-weight: 300 !important;\n  line-height: 1 !important;\n  display: flex !important;\n  align-items: center !important;\n  justify-content: center !important;\n}\n\n.hb-chat-page .hb-input-editor {\n  grid-column: 2 !important;\n  grid-row: 1 !important;\n  width: 100% !important;\n  height: 40px !important;\n  min-height: 40px !important;\n  max-height: 40px !important;\n  padding: 8px 4px !important;\n  border: none !important;\n  border-radius: 0 !important;\n  background: transparent !important;\n  box-shadow: none !important;\n  backdrop-filter: none !important;\n  -webkit-backdrop-filter: none !important;\n}\n.hb-chat-page .hb-input-field,\n.hb-chat-page .hb-input-field-ghost {\n  color: rgba(255,255,255,0.85) !important;\n  font-size: 16px !important;\n  line-height: 24px !important;\n}\n.hb-chat-page .hb-input-field::placeholder,\n.hb-chat-page .hb-input-field-ghost::placeholder { color: rgba(255,255,255,0.65) !important; }\n.hb-chat-page .hb-input-placeholder { display: none !important; }\n\n.hb-chat-page .hb-input-actions {\n  display: flex !important;\n  grid-column: 3 !important;\n  grid-row: 1 !important;\n  align-items: center !important;\n  justify-content: center !important;\n  padding: 0 !important;\n  gap: 0 !important;\n}\n.hb-chat-page .hb-input-actions > *:first-child {\n  display: flex !important;\n  align-items: center !important;\n  justify-content: center !important;\n  width: 34px !important;\n  height: 34px !important;\n  border-radius: 50% !important;\n  background: rgba(255,255,255,0.72) !important;\n  color: #1c1c1e !important;\n}\n.hb-chat-page .hb-input-actions > *:not(:first-child) { display: none !important; }\n\n.hb-chat-page .hb-input-send-wrap {\n  display: flex !important;\n  grid-column: 4 !important;\n  grid-row: 1 !important;\n  align-items: center !important;\n  justify-content: center !important;\n  width: 34px !important;\n  height: 34px !important;\n  padding: 0 !important;\n  margin: 0 !important;\n  opacity: 1 !important;\n  overflow: visible !important;\n}\n.hb-chat-page .hb-input-send {\n  width: 34px !important;\n  height: 34px !important;\n  border-radius: 50% !important;\n  background: rgba(255,255,255,0.72) !important;\n  color: #1c1c1e !important;\n  border: none !important;\n}\n.hb-chat-page .hb-input-send svg {\n  display: block !important;\n  width: 19px !important;\n  height: 19px !important;\n  stroke: #1c1c1e !important;\n}\n\n.hb-chat-page .hb-input-send-wrap { display: flex !important; }\n.hb-chat-page .hb-input-actions { grid-column: 3 !important; justify-content: center !important; }\n.hb-chat-page .hb-input-send svg { display: none !important; }\n.hb-chat-page .hb-input-send::before {\n  content: \"\" !important;\n  width: 21px !important;\n  height: 21px !important;\n  background: url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c1c1e' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='9' y='3' width='6' height='11' rx='3'/><path d='M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8'/></svg>\") center / 21px 21px no-repeat !important;\n}\n\n\n/* ============================================================\n   胶囊内按钮垂直居中 + 语音入口 / 语音模式\n   ============================================================ */\n.hb-chat-page .hb-input-shell .hb-input-avatar,\n.hb-chat-page .hb-input-shell .hb-input-actions,\n.hb-chat-page .hb-input-shell .hb-input-send-wrap {\n  align-self: center !important;\n  justify-self: center !important;\n  margin: 0 !important;\n  padding: 0 !important;\n  top: auto !important;\n  bottom: auto !important;\n  transform: none !important;\n  position: relative !important;\n}\n.hb-chat-page .hb-input-actions button,\n.hb-chat-page .hb-input-actions > div {\n  margin: 0 !important;\n  padding: 0 !important;\n  align-self: center !important;\n  position: relative !important;\n  top: auto !important;\n  transform: none !important;\n}\n\n/* 只有开启语音入口且没有文字时，右侧才显示语音切换 */\n.hb-chat-page .hb-input-shell[data-voice-entry=\"0\"] .hb-input-send-wrap { display: none !important; }\n.hb-chat-page .hb-input-shell[data-voice-entry=\"1\"] .hb-input-send-wrap { display: flex !important; }\n\n/* 语音模式下：隐藏加号和表情，输入区变成按住说话 */\n.hb-chat-page .hb-input-shell[data-voice-mode=\"1\"] {\n  grid-template-columns: minmax(0, 1fr) 36px !important;\n}\n.hb-chat-page .hb-input-shell[data-voice-mode=\"1\"] .hb-input-avatar,\n.hb-chat-page .hb-input-shell[data-voice-mode=\"1\"] .hb-input-actions {\n  display: none !important;\n}\n.hb-chat-page .hb-input-shell[data-voice-mode=\"1\"] .hb-input-editor {\n  grid-column: 1 !important;\n  grid-row: 1 !important;\n  padding: 0 !important;\n}\n.hb-chat-page .hb-input-shell[data-voice-mode=\"1\"] .hb-voice-panel {\n  height: 40px !important;\n  border-radius: 999px !important;\n  background: transparent !important;\n  border: none !important;\n  color: #1c1c1e !important;\n  padding: 0 8px !important;\n}\n.hb-chat-page .hb-input-shell[data-voice-mode=\"1\"] .hb-input-send-wrap {\n  grid-column: 2 !important;\n  grid-row: 1 !important;\n  display: flex !important;\n}\n.hb-chat-page .hb-input-shell[data-voice-mode=\"1\"] .hb-input-send::before {\n  background: url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c1c1e' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='6' width='18' height='12' rx='2'/><path d='M7 10h.01M11 10h.01M15 10h.01M7 14h6'/></svg>\") center / 21px 21px no-repeat !important;\n}\n\n\n/* ============================================================\n   最终修正：按钮上移；表情右侧固定发送键；语音模式切换麦克风\n   ============================================================ */\n.hb-chat-page .hb-input-shell .hb-input-avatar,\n.hb-chat-page .hb-input-shell .hb-input-actions,\n.hb-chat-page .hb-input-shell .hb-input-send-wrap {\n  transform: translateY(-4px) !important;\n  align-self: center !important;\n  margin-top: 0 !important;\n  margin-bottom: 0 !important;\n}\n\n.hb-chat-page .hb-input-shell .hb-input-actions {\n  display: flex !important;\n  grid-column: 3 !important;\n  grid-row: 1 !important;\n  align-items: center !important;\n  justify-content: center !important;\n}\n.hb-chat-page .hb-input-shell .hb-input-actions > *:first-child {\n  display: flex !important;\n  width: 34px !important;\n  height: 34px !important;\n  align-items: center !important;\n  justify-content: center !important;\n  border-radius: 50% !important;\n  background: rgba(255,255,255,0.72) !important;\n  color: #1c1c1e !important;\n}\n.hb-chat-page .hb-input-shell .hb-input-actions > *:not(:first-child) {\n  display: none !important;\n}\n\n/* 表情右边永远显示发送键 */\n.hb-chat-page .hb-input-shell .hb-input-send-wrap {\n  display: flex !important;\n  grid-column: 4 !important;\n  grid-row: 1 !important;\n  width: 34px !important;\n  height: 34px !important;\n  opacity: 1 !important;\n  overflow: visible !important;\n  padding: 0 !important;\n}\n.hb-chat-page .hb-input-shell .hb-input-send {\n  width: 34px !important;\n  height: 34px !important;\n  border-radius: 50% !important;\n  background: rgba(255,255,255,0.72) !important;\n  color: #1c1c1e !important;\n  border: none !important;\n}\n.hb-chat-page .hb-input-shell .hb-input-send svg { display: none !important; }\n.hb-chat-page .hb-input-shell .hb-input-send::before {\n  content: \"\" !important;\n  width: 20px !important;\n  height: 20px !important;\n  background: url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c1c1e' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M21 3L10.5 13.5'/><path d='M21 3l-6.5 18-4-7.5L3 9.5z'/></svg>\") center / 20px 20px no-repeat !important;\n}\n\n/* 语音模式时切换键变成麦克风 */\n.hb-chat-page .hb-input-shell[data-voice-mode=\"1\"] .hb-input-send::before {\n  background: url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c1c1e' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><rect x='9' y='3' width='6' height='11' rx='3'/><path d='M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8'/></svg>\") center / 20px 20px no-repeat !important;\n}\n\n/* 占位文字灰色一点 */\n.hb-chat-page .hb-input-field::placeholder,\n.hb-chat-page .hb-input-field-ghost::placeholder {\n  color: rgba(120,120,120,0.72) !important;\n  -webkit-text-fill-color: rgba(120,120,120,0.72) !important;\n}\n.hb-chat-page .hb-input-field,\n.hb-chat-page .hb-input-field-ghost { color: #333 !important; }\n\n\n/* 整页聊天背景：不拦截用户上传的背景层 */\n.hb-chat-page {\n  background: transparent !important;\n}\n.hb-chat-page .hb-chat-background {\n  display: block !important;\n  visibility: visible !important;\n  opacity: 1 !important;\n  z-index: 0 !important;\n}\n.hb-chat-page .hb-chat-background-image {\n  display: block !important;\n  visibility: visible !important;\n}\n.hb-chat-page > div[style*=\"overflow-y: auto\"] {\n  background: transparent !important;\n}\n\n\n/* 发送键强制显示：覆盖 data-voice-entry 的隐藏规则 */\n.hb-chat-page .hb-input-shell[data-voice-entry=\"0\"] .hb-input-send-wrap,\n.hb-chat-page .hb-input-shell[data-voice-entry=\"1\"] .hb-input-send-wrap,\n.hb-chat-page .hb-input-shell .hb-input-send-wrap {\n  display: flex !important;\n  visibility: visible !important;\n  opacity: 1 !important;\n  width: 34px !important;\n  min-width: 34px !important;\n  height: 34px !important;\n  grid-column: 4 !important;\n  grid-row: 1 !important;\n  overflow: visible !important;\n  pointer-events: auto !important;\n}\n.hb-chat-page .hb-input-shell[data-voice-entry=\"0\"] .hb-input-send,\n.hb-chat-page .hb-input-shell[data-voice-entry=\"1\"] .hb-input-send {\n  display: flex !important;\n  visibility: visible !important;\n  opacity: 1 !important;\n}\n\n/* 用户上传的整页聊天背景，优先级高于主题底色 */\n.hb-chat-page.hb-chat-page,\nbody .hb-chat-page {\n  background: transparent !important;\n  background-color: transparent !important;\n}\n.hb-chat-page.hb-chat-page .hb-chat-background {\n  display: block !important;\n  visibility: visible !important;\n  opacity: 1 !important;\n  position: absolute !important;\n  inset: 0 !important;\n  z-index: 0 !important;\n  pointer-events: none !important;\n}\n.hb-chat-page.hb-chat-page .hb-chat-background-image {\n  display: block !important;\n  visibility: visible !important;\n  position: absolute !important;\n  inset: 0 !important;\n  width: 100% !important;\n  height: 100% !important;\n  object-fit: cover !important;\n}\n.hb-chat-page.hb-chat-page > div[style*=\"overflow-y: auto\"] {\n  background: transparent !important;\n}\n\n\n/* 加号底圆缩小、变浅、加号居中 */\n.hb-chat-page .hb-input-shell .hb-input-avatar {\n  width: 34px !important;\n  min-width: 34px !important;\n  height: 34px !important;\n  max-height: 34px !important;\n  align-self: center !important;\n  justify-self: center !important;\n  margin: 0 !important;\n  border-radius: 50% !important;\n  background: rgba(255,255,255,0.46) !important;\n  overflow: hidden !important;\n  position: relative !important;\n}\n.hb-chat-page .hb-input-shell .hb-input-avatar::before {\n  content: \"+\" !important;\n  position: absolute !important;\n  inset: 0 !important;\n  display: flex !important;\n  align-items: center !important;\n  justify-content: center !important;\n  color: #1c1c1e !important;\n  font-size: 25px !important;\n  font-weight: 300 !important;\n  line-height: 1 !important;\n  transform: translateY(-1px) !important;\n  text-align: center !important;\n}\n\n\n/* 去掉实心白底，加号使用和输入胶囊一致的独立玻璃层 */\n.hb-chat-page .hb-input-shell .hb-input-avatar {\n  background: rgba(255,255,255,0.30) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n  box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), 0 2px 8px rgba(0,0,0,0.04) !important;\n  border: none !important;\n}\n\n\n/* 去掉标题名字下面多余的内层玻璃框 */\n.hb-chat-page.hb-chat-page .hb-chat-header-title,\n.hb-chat-page.hb-chat-page .hb-chat-header-title.glass {\n  background: transparent !important;\n  background-color: transparent !important;\n  background-image: none !important;\n  border: none !important;\n  box-shadow: none !important;\n  -webkit-backdrop-filter: none !important;\n  backdrop-filter: none !important;\n  border-radius: 0 !important;\n  padding: 0 !important;\n  margin: 0 !important;\n  overflow: visible !important;\n}\n.hb-chat-page.hb-chat-page .hb-chat-header-title::before,\n.hb-chat-page.hb-chat-page .hb-chat-header-title::after {\n  content: none !important;\n  display: none !important;\n}\n.hb-chat-page.hb-chat-page .hb-chat-header-title .hb-chat-header-name {\n  background: transparent !important;\n  box-shadow: none !important;\n  border: none !important;\n  padding: 0 !important;\n}\n\n\n/* ============================================================\n   夜间模式\n   ============================================================ */\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-back,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-profile,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-call {\n  background: rgba(28,28,30,0.42) !important;\n  box-shadow: 0 6px 18px rgba(0,0,0,0.24) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-back::before {\n  filter: invert(1) !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-back::after {\n  background: #f2f2f7 !important;\n  color: #111 !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-title,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-title .hb-chat-header-name {\n  color: #f5f5f7 !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-profile::after {\n  color: #b6b6bb !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-call {\n  color: #f5f5f7 !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-chat-header-call svg {\n  stroke: #f5f5f7 !important;\n}\n\n/* 底部胶囊 */\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-shell,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-shell[data-expanded=\"0\"],\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-shell[data-expanded=\"1\"] {\n  background: rgba(28,28,30,0.46) !important;\n  box-shadow: 0 6px 18px rgba(0,0,0,0.26) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-avatar,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-actions > *:first-child,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-send {\n  background: rgba(255,255,255,0.12) !important;\n  box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 2px 8px rgba(0,0,0,0.16) !important;\n  -webkit-backdrop-filter: blur(22px) saturate(180%) !important;\n  backdrop-filter: blur(22px) saturate(180%) !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-avatar::before,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-actions > *:first-child,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-send {\n  color: #f5f5f7 !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-send::before {\n  filter: invert(1) !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-field,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-field-ghost {\n  color: #f5f5f7 !important;\n  -webkit-text-fill-color: #f5f5f7 !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-field::placeholder,\n:root[data-theme=\"dark\"] .hb-chat-page .hb-input-field-ghost::placeholder {\n  color: rgba(235,235,240,0.48) !important;\n  -webkit-text-fill-color: rgba(235,235,240,0.48) !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-voice-panel {\n  color: #f5f5f7 !important;\n}\n:root[data-theme=\"dark\"] .hb-chat-page .hb-voice-hint {\n  color: rgba(235,235,240,0.6) !important;\n}\n",
         "chatBackgroundOpacity": 1,
         "activeUserAvatarFrame": "74779b2d-b77f-46e9-8c7f-2131dac9d9e9",
-        "activeCharAvatarFrame": "/frames/cute/circle/2026-04-24 003617.png",
+        "activeCharAvatarFrame": "/frames/couple/circle/2026-03-17 123224.png",
         "chatHeaderUserFrame": "1604a567-4e82-48e8-8dc3-808f2c3049fc",
         "chatHeaderCharFrame": "/frames/cute/circle/兔子.gif",
         "chatBackgroundDim": 0.15,
@@ -7427,6 +7427,23 @@
         "id": "134d5664-6649-4b4b-87b3-c8ad34ce7069",
         "createdAt": 1796374147417,
         "updatedAt": 1796375471918
+      },
+      {
+        "groupId": "114f8145-525b-4fa4-b123-ed514ef2b0fd",
+        "ownerType": "memory",
+        "ownerId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "kind": "sticker",
+        "name": "诶！这个那个…（紧张）",
+        "content": "4c25e21e-346f-4045-81b0-20ae1970b5a4",
+        "hidden": false,
+        "sourceType": "picked_from_user_message",
+        "originalSenderId": "user",
+        "pickedAt": 1797593015772,
+        "id": "135bf80d-3b07-4d33-b9e0-4e5eb611055e",
+        "createdAt": 1797593015772,
+        "updatedAt": 1797593016019,
+        "useCount": 1,
+        "lastUsedAt": 1797593016019
       },
       {
         "groupId": "fef4fa57-e94c-4b9c-896e-72b33ffd4bbf",
@@ -64167,7 +64184,9 @@
         "ttsEnabled": true,
         "id": "e88496c5-b307-44ec-821a-537d0f6c28bd",
         "createdAt": 1795189839607,
-        "updatedAt": 1795189839607
+        "updatedAt": 1797592983014,
+        "useCount": 1,
+        "lastUsedAt": 1797592983014
       },
       {
         "groupId": "1ad9288b-899e-426c-9d33-c27718a4cc14",
@@ -71913,6 +71932,18 @@
       },
       {
         "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "role": "system",
+        "kind": "system_pick",
+        "content": "偷偷顺走了小乖的表情包「诶！这个那个…（紧张）」",
+        "senderId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "createdAt": 1797593016009,
+        "id": "0a613e1b-8cbe-47b0-83f8-b776650f727f",
+        "read": true,
+        "status": "normal",
+        "unreadFlag": 0
+      },
+      {
+        "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
         "characterId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
         "senderId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
         "role": "character",
@@ -72297,6 +72328,23 @@
         "mediaGroupId": "b5e067b9-bf4a-4413-9f0f-a9098e4d611a",
         "stickerCard": true,
         "cardMediaKind": "sticker"
+      },
+      {
+        "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "characterId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "role": "character",
+        "kind": "frame_change",
+        "content": "偷偷换上了新头像框",
+        "frameUrl": "/frames/couple/circle/2026-03-17 123224.png",
+        "frameTarget": "bubble",
+        "delivery": {
+          "toUser": "delivered"
+        },
+        "id": "0ece6cfd-0b77-4690-a17a-07ac9725dfda",
+        "createdAt": 1797592908857,
+        "read": true,
+        "status": "normal",
+        "unreadFlag": 0
       },
       {
         "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
@@ -75274,6 +75322,33 @@
         "id": "28b6789b-e0d7-435d-8b0d-67a7acf1fc9b",
         "createdAt": 1797070600984,
         "read": false,
+        "status": "normal",
+        "unreadFlag": 0
+      },
+      {
+        "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "characterId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "senderId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "role": "character",
+        "kind": "media_group",
+        "messageType": "media_group",
+        "content": "[图片]",
+        "mediaGroupId": "1b857b3d-56ee-4e46-a70d-2d2e490e470d",
+        "replyToId": "b0654cd1-3f79-45c5-967c-05f97ae76176",
+        "createdAt": 1797593016009,
+        "cardId": "135bf80d-3b07-4d33-b9e0-4e5eb611055e",
+        "stickerCard": true,
+        "cardMediaKind": "sticker",
+        "cardOrigin": {
+          "cardId": "135bf80d-3b07-4d33-b9e0-4e5eb611055e",
+          "sourceType": "proactive_push",
+          "sourceLabel": "字卡"
+        },
+        "delivery": {
+          "toUser": "delivered"
+        },
+        "id": "28bb9205-baac-4ba0-a09a-b6f19b0f69d3",
+        "read": true,
         "status": "normal",
         "unreadFlag": 0
       },
@@ -80181,9 +80256,9 @@
         },
         "id": "515b8a8f-2548-4e38-b9e8-b7a0b18479e6",
         "createdAt": 1797589593438,
-        "read": false,
+        "read": true,
         "status": "normal",
-        "unreadFlag": 1
+        "unreadFlag": 0
       },
       {
         "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
@@ -81138,9 +81213,9 @@
         },
         "id": "57d35559-290a-47dc-a928-d5f7dff51ca5",
         "createdAt": 1797589592895,
-        "read": false,
+        "read": true,
         "status": "normal",
-        "unreadFlag": 1
+        "unreadFlag": 0
       },
       {
         "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
@@ -89368,6 +89443,24 @@
       },
       {
         "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "characterId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "senderId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "role": "character",
+        "kind": "text",
+        "content": "怎么才来找我…",
+        "cardId": "e88496c5-b307-44ec-821a-537d0f6c28bd",
+        "emotionSnapshots": [],
+        "createdAt": 1797592983008,
+        "delivery": {
+          "toUser": "delivered"
+        },
+        "id": "a8e2381b-966a-4ddc-a5b2-a18ce43db9c0",
+        "read": true,
+        "status": "normal",
+        "unreadFlag": 0
+      },
+      {
+        "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
         "role": "system",
         "kind": "system_pick",
         "content": "偷偷顺走了小乖的表情包「被摸摸头」",
@@ -90140,6 +90233,21 @@
         "content": "个你能不能不要顶着个绿油油的头像框",
         "id": "b0230842-94d1-4d8e-8a98-f85ed146b203",
         "createdAt": 1796146273868,
+        "read": false,
+        "status": "normal",
+        "unreadFlag": 0
+      },
+      {
+        "roomId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "characterId": "e66a33a7-3307-425f-8a33-7a4f1197f330",
+        "role": "user",
+        "kind": "text",
+        "content": "气煞我也",
+        "delivery": {
+          "toCharacter": "delivered"
+        },
+        "id": "b0654cd1-3f79-45c5-967c-05f97ae76176",
+        "createdAt": 1797592928617,
         "read": false,
         "status": "normal",
         "unreadFlag": 0
@@ -98568,6 +98676,22 @@
         "groupId": "1ab3cd99-3099-4578-982d-4e81a5695447",
         "layoutSeed": 2133645465,
         "createdAt": 1797444992146
+      },
+      {
+        "messageId": "28bb9205-baac-4ba0-a09a-b6f19b0f69d3",
+        "groupType": "image",
+        "attachments": [
+          {
+            "attachmentId": "74a7d19e-9d32-46dc-8897-481f8b5cd3fb",
+            "groupId": "",
+            "type": "image",
+            "order": 0,
+            "blobId": "4c25e21e-346f-4045-81b0-20ae1970b5a4"
+          }
+        ],
+        "groupId": "1b857b3d-56ee-4e46-a70d-2d2e490e470d",
+        "layoutSeed": 181033913,
+        "createdAt": 1797593016012
       },
       {
         "messageId": "c46090a7-5ab8-4b14-8f71-3c1df7cc50e7",
